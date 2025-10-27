@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jurisprudência TCE-GO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔎 Buscador de Jurisprudência TCE-GO</h1>
+  </header>
+
+  <main>
+    <form id="search-form">
+      <div class="row">
+        <input type="text" id="search-input" placeholder="Digite palavras-chave, ex: Goinfra contrato">
+        <button type="submit">Buscar</button>
+      </div>
+
+      <div class="filters">
+        <label>
+          <span>Ano</span>
+          <input type="number" id="filter-year" min="2000" max="2099" placeholder="ex: 2023">
+        </label>
+
+        <label>
+          <span>Relator</span>
+          <input type="text" id="filter-rapporteur" placeholder="Nome do relator">
+        </label>
+
+        <label>
+          <span>Tipo de decisão</span>
+          <select id="filter-type">
+            <option value="">Qualquer</option>
+            <option value="acórdão">Acórdão</option>
+            <option value="decisão">Decisão</option>
+            <option value="resolução">Resolução</option>
+          </select>
+        </label>
+      </div>
+    </form>
+
+    <div id="help">Os resultados abrirão no site oficial do TCE-GO.</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html><input type="text" id="filter-rapporteur" placeholder="Nome do relator" autocomplete="off">
+<ul id="rapporteur-list" class="autocomplete-list"></ul>
